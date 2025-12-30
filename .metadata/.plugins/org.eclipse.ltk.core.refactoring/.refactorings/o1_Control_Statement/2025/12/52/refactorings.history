@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Extract local variable &apos;i&apos; from expression &apos;1&apos;&#x0D;&#x0A;- Original project: &apos;o1_Control_Statement&apos;&#x0D;&#x0A;- Variable name: &apos;i&apos;&#x0D;&#x0A;- Destination method: &apos;com.Looping_Statement.ForA.main(...)&apos;&#x0D;&#x0A;- Variable expression: &apos;1&apos;&#x0D;&#x0A;- Replace occurrences of expression with variable" description="Extract local variable &apos;i&apos;" final="false" id="org.eclipse.jdt.ui.extract.temp" input="/src&lt;com.Looping_Statement{ForA.java" name="i" replace="true" replaceAllInThisFile="false" selection="106 1" stamp="1766413374507" varType="false" version="1.0"/>
+</session>

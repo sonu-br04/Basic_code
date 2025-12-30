@@ -1,0 +1,20 @@
+package com.Youtube;
+
+public class SumFactorial {
+	public static void main(String[] args) {
+		int n = 123;
+		int num = n;
+		int sum = 0;
+
+		while (num != 0) {
+			int digit = num % 10;
+			int fact = 1;
+			for (int i = 1; i <= fact; i++) {
+				fact = fact * i;
+			}
+			sum = sum + fact;
+			num = num / 10;
+		}
+		System.out.println(sum);
+	}
+}
