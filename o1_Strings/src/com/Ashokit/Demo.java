@@ -3,9 +3,10 @@ package com.Ashokit;
 public class Demo {
 	public static void main(String[] args) {
 
-		String str = "Hello";
+		String s1 = "hyberabad";
 
-		System.out.println(str);
-		System.out.println(str.length());
+		String s2 = s1.replace("bad", "good");
+		System.out.println(s2);
+
 	}
 }
