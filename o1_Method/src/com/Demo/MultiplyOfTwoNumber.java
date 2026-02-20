@@ -8,10 +8,11 @@ public class MultiplyOfTwoNumber {
 	}
 
 	public static void main(String[] args) {
+		
 		int a = 10;
 		int b = 2;
 
 		int Multiply = Multiply(a, b);
-		System.out.println(Multiply);
+		System.out.println(" Multiply = " + Multiply);
 	}
 }

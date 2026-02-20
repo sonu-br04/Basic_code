@@ -9,7 +9,7 @@ public class Demo {
 		m1('A');
 		m1(3.3 + 1);
 
-		System.out.println(m2());
+		System.out.println((char)m2());
 	}
 
 	public static void m1(double d) {

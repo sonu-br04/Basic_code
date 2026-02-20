@@ -14,6 +14,6 @@ public class Factorial {
 	public static void main(String[] args) {
 		int n = 5;
 		int result = fact(n);
-		System.out.println(result);
+		System.out.println("result " +result );
 	}
 }
